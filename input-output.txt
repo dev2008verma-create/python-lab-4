@@ -1,0 +1,22 @@
+FPL19: NumPy Array Analyzer Lab 4 – Sample Input/Output
+
+Sample 1
+
+Input: 5 10 20 30 40 50
+
+Output: Maximum: 50 Minimum: 10 Mean: 30.00 Sliced elements: [20 40]
+Array after adding 5: [15 25 35 45 55]
+
+Sample 2 (includes negative numbers and zero)
+
+Input: 6 -10 -5 0 5 10 15
+
+Output: Maximum: 15 Minimum: -10 Mean: 2.50 Sliced elements: [-5 5 15]
+Array after adding 5: [-5 0 5 10 15 20]
+
+Sample 3
+
+Input: 4 2 4 6 8
+
+Output: Maximum: 8 Minimum: 2 Mean: 5.00 Sliced elements: [4 8] Array
+after adding 5: [ 7 9 11 13]
