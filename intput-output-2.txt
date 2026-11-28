@@ -1,0 +1,49 @@
+FPL20: Pandas Filtering and Sorting
+Lab 4 – Sample Input/Output
+
+Sample 1: Eligible students
+
+Input:
+5
+Aman 85 90
+Riya 72 80
+Karan 55 90
+Neha 60 75
+Vikas 90 70
+
+Output:
+Name  Marks  Attendance
+Aman     85          90
+Neha     60          75
+Total Eligible: 2
+
+
+Sample 2: No eligible students
+
+Input:
+3
+Aman 55 90
+Riya 80 70
+Karan 59 74
+
+Output:
+No Eligible Students
+Total Eligible: 0
+
+
+Sample 3: Students with tied marks
+
+Input:
+4
+Zara 80 85
+Aman 80 90
+Riya 75 75
+Karan 80 75
+
+Output:
+Name  Marks  Attendance
+Aman     80          90
+Karan    80          75
+Zara     80          85
+Riya     75          75
+Total Eligible: 4
